@@ -1,0 +1,767 @@
+{
+  "verifiedUtc": "2026-12-27T14:52:12Z",
+  "eosDate": "2027-01-31",
+  "totalTrackedApps": 39,
+  "appsGe200Installs": 30,
+  "totalAffectedCompanies": 14422,
+  "totalAffectedSeats": 3629445,
+  "apps": [
+    {
+      "key": "Addteq.Excellentable",
+      "name": "Excellentable Spreadsheet for Confluence",
+      "vendor": "Addteq Inc",
+      "installs": 1239,
+      "users": 741383,
+      "rating": 3.44,
+      "hosts": [
+        "confluence"
+      ],
+      "lastReleaseDate": "2026-02-19",
+      "priceAnnual100Usd": 700.0,
+      "priceAnnual500Usd": 3500.0,
+      "marketplaceUrl": "https://marketplace.atlassian.com/apps/1211672",
+      "risk": "HIGH_EXPOSURE",
+      "riskLabel": "HIGH (Unmigrated Connect)",
+      "replacement": null
+    },
+    {
+      "key": "cql-search",
+      "name": "CQL Search",
+      "vendor": "StreamlineSoft",
+      "installs": 950,
+      "users": 230439,
+      "rating": 5.0,
+      "hosts": [
+        "confluence"
+      ],
+      "lastReleaseDate": "2024-07-11",
+      "priceAnnual100Usd": 50.0,
+      "priceAnnual500Usd": 185.0,
+      "marketplaceUrl": "https://marketplace.atlassian.com/apps/1213090",
+      "risk": "CRITICAL_ABANDONED",
+      "riskLabel": "CRITICAL (Abandoned Connect)",
+      "replacement": {
+        "status": "PRIORITY_PASS",
+        "name": "BulkForge + CQL Pro (Priority Migration Track)",
+        "url": "#priority-migration-pass",
+        "note": "Abandoned since Jul 2024 (950 orgs / 230k seats). Reserve Pure-Forge CQL search replacement."
+      }
+    },
+    {
+      "key": "ru.teamlead.jira.plugins.JIRA-Teamlead-Calendar",
+      "name": "Calendar for Jira (Timeline Roadmap, Planning & Events)",
+      "vendor": "Teamlead",
+      "installs": 945,
+      "users": 180187,
+      "rating": 3.33,
+      "hosts": [
+        "jira"
+      ],
+      "lastReleaseDate": "2026-10-16",
+      "priceAnnual100Usd": 600.0,
+      "priceAnnual500Usd": 2295.0,
+      "marketplaceUrl": "https://marketplace.atlassian.com/apps/1210975",
+      "risk": "HIGH_EXPOSURE",
+      "riskLabel": "HIGH (Unmigrated Connect)",
+      "replacement": {
+        "status": "LIVE_NOW",
+        "name": "ReleaseGate Freeze & Calendar (Runs on Atlassian Forge)",
+        "url": "https://marketplace.atlassian.com/search?hosting=cloud&product=jira&query=ReleaseGate+Liebreich",
+        "note": "Live Zero-Egress Jira release calendar & freeze windows (20% Partner Margin)."
+      }
+    },
+    {
+      "key": "biz.epicreport.epicreports",
+      "name": "Pivot Report: Roll Up Epic Issues, Worklogs & Time in Status",
+      "vendor": "Colined",
+      "installs": 894,
+      "users": 195929,
+      "rating": 4.98,
+      "hosts": [
+        "jira"
+      ],
+      "lastReleaseDate": "2026-02-17",
+      "priceAnnual100Usd": 1800.0,
+      "priceAnnual500Usd": 4250.0,
+      "marketplaceUrl": "https://marketplace.atlassian.com/apps/1215414",
+      "risk": "HIGH_EXPOSURE",
+      "riskLabel": "HIGH (Unmigrated Connect)",
+      "replacement": {
+        "status": "LIVE_NOW",
+        "name": "CyclePulse (Runs on Atlassian Forge)",
+        "url": "https://marketplace.atlassian.com/search?hosting=cloud&product=jira&query=CyclePulse+Liebreich",
+        "note": "Live Zero-Egress Jira delivery & cycle analytics (20% Partner Margin)."
+      }
+    },
+    {
+      "key": "de.catworkx.jira.plugins.outlook2jira",
+      "name": "Outlook Connector for Jira",
+      "vendor": "gesesoft",
+      "installs": 670,
+      "users": 87184,
+      "rating": 4.07,
+      "hosts": [
+        "jira"
+      ],
+      "lastReleaseDate": "2025-02-03",
+      "priceAnnual100Usd": 750.0,
+      "priceAnnual500Usd": 2125.0,
+      "marketplaceUrl": "https://marketplace.atlassian.com/apps/1210861",
+      "risk": "HIGH_EXPOSURE",
+      "riskLabel": "HIGH (Unmigrated Connect)",
+      "replacement": null
+    },
+    {
+      "key": "tech.labs.cloud.app.swagger.ui",
+      "name": "Swagger UI for Confluence",
+      "vendor": "Tech Labs",
+      "installs": 643,
+      "users": 54074,
+      "rating": 4.53,
+      "hosts": [
+        "confluence"
+      ],
+      "lastReleaseDate": "2025-04-24",
+      "priceAnnual100Usd": 100.0,
+      "priceAnnual500Usd": 300.0,
+      "marketplaceUrl": "https://marketplace.atlassian.com/apps/1220747",
+      "risk": "HIGH_EXPOSURE",
+      "riskLabel": "HIGH (Unmigrated Connect)",
+      "replacement": null
+    },
+    {
+      "key": "com.elitesoftsp.confluence.tiny.question.answer.plugins",
+      "name": "Questions & Answers",
+      "vendor": "EliteSoft",
+      "installs": 636,
+      "users": 220437,
+      "rating": 3.89,
+      "hosts": [
+        "confluence"
+      ],
+      "lastReleaseDate": "2024-12-10",
+      "priceAnnual100Usd": 400.0,
+      "priceAnnual500Usd": 1350.0,
+      "marketplaceUrl": "https://marketplace.atlassian.com/apps/1217080",
+      "risk": "CRITICAL_ABANDONED",
+      "riskLabel": "CRITICAL (Abandoned Connect)",
+      "replacement": null
+    },
+    {
+      "key": "ru.teamlead.jira.plugins.teamlead-crm-plugin-for-jira",
+      "name": "CRM for Jira (Customers & Sales)",
+      "vendor": "Teamlead",
+      "installs": 589,
+      "users": 74968,
+      "rating": 3.53,
+      "hosts": [
+        "jira"
+      ],
+      "lastReleaseDate": "2026-10-16",
+      "priceAnnual100Usd": 1800.0,
+      "priceAnnual500Usd": 5800.0,
+      "marketplaceUrl": "https://marketplace.atlassian.com/apps/1211588",
+      "risk": "HIGH_EXPOSURE",
+      "riskLabel": "HIGH (Unmigrated Connect)",
+      "replacement": null
+    },
+    {
+      "key": "onedrive-jira",
+      "name": "OneDrive & SharePoint for Jira",
+      "vendor": "Bilith (Office 365 apps)",
+      "installs": 514,
+      "users": 105544,
+      "rating": 3.16,
+      "hosts": [
+        "jira"
+      ],
+      "lastReleaseDate": "2026-10-27",
+      "priceAnnual100Usd": 350.0,
+      "priceAnnual500Usd": 900.0,
+      "marketplaceUrl": "https://marketplace.atlassian.com/apps/1216788",
+      "risk": "HIGH_EXPOSURE",
+      "riskLabel": "HIGH (Unmigrated Connect)",
+      "replacement": null
+    },
+    {
+      "key": "com.osowskit.jira.github.app",
+      "name": "Create GitHub Branches from Jira",
+      "vendor": "Shim Technologies LLC",
+      "installs": 479,
+      "users": 34374,
+      "rating": 2.94,
+      "hosts": [
+        "jira"
+      ],
+      "lastReleaseDate": "2026-02-17",
+      "priceAnnual100Usd": 100.0,
+      "priceAnnual500Usd": 300.0,
+      "marketplaceUrl": "https://marketplace.atlassian.com/apps/1217260",
+      "risk": "MEDIUM_LEGACY",
+      "riskLabel": "MEDIUM (Legacy Connect)",
+      "replacement": null
+    },
+    {
+      "key": "retros-confluence-jira-integration",
+      "name": "Agile Retrospectives for Confluence (Connector to Jira)",
+      "vendor": "Catapult Labs, LLC",
+      "installs": 371,
+      "users": 60096,
+      "rating": 2.25,
+      "hosts": [
+        "jira"
+      ],
+      "lastReleaseDate": "2026-12-15",
+      "priceAnnual100Usd": null,
+      "priceAnnual500Usd": null,
+      "marketplaceUrl": "https://marketplace.atlassian.com/apps/1219413",
+      "risk": "MEDIUM_LEGACY",
+      "riskLabel": "MEDIUM (Legacy Connect)",
+      "replacement": null
+    },
+    {
+      "key": "app.wordart.confluence",
+      "name": "WordArt for Confluence",
+      "vendor": "CollabSoft",
+      "installs": 359,
+      "users": 48992,
+      "rating": 5.0,
+      "hosts": [
+        "confluence"
+      ],
+      "lastReleaseDate": "2020-07-13",
+      "priceAnnual100Usd": null,
+      "priceAnnual500Usd": null,
+      "marketplaceUrl": "https://marketplace.atlassian.com/apps/1222768",
+      "risk": "CRITICAL_ABANDONED",
+      "riskLabel": "CRITICAL (Abandoned Connect)",
+      "replacement": null
+    },
+    {
+      "key": "bulk-action-tools",
+      "name": "Bulk Action Tools",
+      "vendor": "StreamlineSoft",
+      "installs": 352,
+      "users": 51528,
+      "rating": 2.77,
+      "hosts": [
+        "confluence"
+      ],
+      "lastReleaseDate": "2022-02-26",
+      "priceAnnual100Usd": 200.0,
+      "priceAnnual500Usd": 475.0,
+      "marketplaceUrl": "https://marketplace.atlassian.com/apps/1212559",
+      "risk": "CRITICAL_ABANDONED",
+      "riskLabel": "CRITICAL (Abandoned Connect)",
+      "replacement": {
+        "status": "PRIORITY_PASS",
+        "name": "BulkForge + CQL Pro (Priority Migration Track)",
+        "url": "#priority-migration-pass",
+        "note": "Abandoned since Feb 2022 (352 orgs / 51k seats). Reserve Pure-Forge Confluence bulk operations."
+      }
+    },
+    {
+      "key": "net.collabsoft.plugins.jira.jira-version-sync",
+      "name": "Version & Component Sync for Jira",
+      "vendor": "CollabSoft",
+      "installs": 334,
+      "users": 294126,
+      "rating": 4.07,
+      "hosts": [
+        "jira"
+      ],
+      "lastReleaseDate": "2026-03-27",
+      "priceAnnual100Usd": 960.0,
+      "priceAnnual500Usd": 3605.0,
+      "marketplaceUrl": "https://marketplace.atlassian.com/apps/1211721",
+      "risk": "MEDIUM_LEGACY",
+      "riskLabel": "MEDIUM (Legacy Connect)",
+      "replacement": {
+        "status": "PRIORITY_PASS",
+        "name": "SyncForge Version & Component Sync (Priority Migration Track)",
+        "url": "#priority-migration-pass",
+        "note": "334 orgs / 294k seats ($960-$3.6k/yr). Reserve Pure-Forge multi-project sync + 40% founding discount."
+      }
+    },
+    {
+      "key": "com.topshelfsolution.simpletasklists",
+      "name": "Simple Tasklists",
+      "vendor": "Top Shelf Solutions",
+      "installs": 315,
+      "users": 286352,
+      "rating": 4.47,
+      "hosts": [
+        "jira"
+      ],
+      "lastReleaseDate": "2024-09-14",
+      "priceAnnual100Usd": 500.0,
+      "priceAnnual500Usd": 1150.0,
+      "marketplaceUrl": "https://marketplace.atlassian.com/apps/1213106",
+      "risk": "CRITICAL_ABANDONED",
+      "riskLabel": "CRITICAL (Abandoned Connect)",
+      "replacement": null
+    },
+    {
+      "key": "me.davidsimpson.confluence.addon.google-analytics-for-confluence",
+      "name": "Google Analytics in Confluence",
+      "vendor": "David Simpson Apps",
+      "installs": 296,
+      "users": 54384,
+      "rating": 4.66,
+      "hosts": [
+        "confluence"
+      ],
+      "lastReleaseDate": "2026-05-28",
+      "priceAnnual100Usd": 200.0,
+      "priceAnnual500Usd": 1000.0,
+      "marketplaceUrl": "https://marketplace.atlassian.com/apps/1216936",
+      "risk": "MEDIUM_LEGACY",
+      "riskLabel": "MEDIUM (Legacy Connect)",
+      "replacement": null
+    },
+    {
+      "key": "io.jodocus.jira.project.labels",
+      "name": "Project Labels \u2013\u00a0Label Automation & Label Manager for Jira",
+      "vendor": "Polymetis Apps",
+      "installs": 285,
+      "users": 14118,
+      "rating": 3.5,
+      "hosts": [
+        "jira"
+      ],
+      "lastReleaseDate": "2026-08-26",
+      "priceAnnual100Usd": 550.0,
+      "priceAnnual500Usd": 1325.0,
+      "marketplaceUrl": "https://marketplace.atlassian.com/apps/1222489",
+      "risk": "MEDIUM_LEGACY",
+      "riskLabel": "MEDIUM (Legacy Connect)",
+      "replacement": null
+    },
+    {
+      "key": "com.soldevelo.apps.resource_planning",
+      "name": "Team Planner - Resource Planning and Capacity Planning",
+      "vendor": "SolDevelo",
+      "installs": 280,
+      "users": 24765,
+      "rating": 4.29,
+      "hosts": [
+        "jira"
+      ],
+      "lastReleaseDate": "2026-11-13",
+      "priceAnnual100Usd": 500.0,
+      "priceAnnual500Usd": 1525.0,
+      "marketplaceUrl": "https://marketplace.atlassian.com/apps/1229442",
+      "risk": "MEDIUM_LEGACY",
+      "riskLabel": "MEDIUM (Legacy Connect)",
+      "replacement": {
+        "status": "LIVE_NOW",
+        "name": "CapacityPulse (Runs on Atlassian Forge)",
+        "url": "https://marketplace.atlassian.com/search?hosting=cloud&product=jira&query=CapacityPulse+Liebreich",
+        "note": "Live Zero-Egress Jira capacity & workload planning (20% Partner Margin)."
+      }
+    },
+    {
+      "key": "pro.behave.hosted",
+      "name": "Behave Pro: BDD in Jira with Cucumber",
+      "vendor": "Hindsight Software Ltd",
+      "installs": 271,
+      "users": 100109,
+      "rating": 4.44,
+      "hosts": [
+        "jira"
+      ],
+      "lastReleaseDate": "2022-11-24",
+      "priceAnnual100Usd": 3750.0,
+      "priceAnnual500Usd": 8500.0,
+      "marketplaceUrl": "https://marketplace.atlassian.com/apps/1211664",
+      "risk": "CRITICAL_ABANDONED",
+      "riskLabel": "CRITICAL (Abandoned Connect)",
+      "replacement": {
+        "status": "PRIORITY_PASS",
+        "name": "SpecForge Zero-Egress BDD/Cucumber (Priority Migration Track)",
+        "url": "#priority-migration-pass",
+        "note": "Abandoned since Nov 2022 (271 orgs / 100k seats, $3.75k-$8.5k/yr). Reserve 1-click Gherkin import + 40% founding discount."
+      }
+    },
+    {
+      "key": "org.hotovo.sketch-confluence",
+      "name": "Sketch Image Editor for Confluence",
+      "vendor": "TeamOps FACTORY (Solumiss Group)",
+      "installs": 257,
+      "users": 119001,
+      "rating": 4.12,
+      "hosts": [
+        "confluence"
+      ],
+      "lastReleaseDate": "2025-10-14",
+      "priceAnnual100Usd": 500.0,
+      "priceAnnual500Usd": 1450.0,
+      "marketplaceUrl": "https://marketplace.atlassian.com/apps/1211075",
+      "risk": "MEDIUM_LEGACY",
+      "riskLabel": "MEDIUM (Legacy Connect)",
+      "replacement": null
+    },
+    {
+      "key": "com.methoda.plugins.rtl-for-confluence",
+      "name": "RTL for Confluence",
+      "vendor": "Methoda",
+      "installs": 256,
+      "users": 34279,
+      "rating": 4.58,
+      "hosts": [
+        "confluence"
+      ],
+      "lastReleaseDate": "2026-07-14",
+      "priceAnnual100Usd": 1700.0,
+      "priceAnnual500Usd": 5300.0,
+      "marketplaceUrl": "https://marketplace.atlassian.com/apps/1228597",
+      "risk": "HIGH_EXPOSURE",
+      "riskLabel": "HIGH (Unmigrated Connect)",
+      "replacement": {
+        "status": "PRIORITY_PASS",
+        "name": "RTL Forge for Confluence (Priority Migration Track)",
+        "url": "#priority-migration-pass",
+        "note": "256 orgs / 34k seats ($1.7k-$5.3k/yr). Reserve native Forge RTL replacement + 40% founding discount."
+      }
+    },
+    {
+      "key": "net.veniture.jira.cloud.trophies4j",
+      "name": "Trophies - Gamification for Jira",
+      "vendor": "Caelor",
+      "installs": 239,
+      "users": 13657,
+      "rating": 4.38,
+      "hosts": [
+        "jira"
+      ],
+      "lastReleaseDate": "2024-06-13",
+      "priceAnnual100Usd": 1100.0,
+      "priceAnnual500Usd": 3125.0,
+      "marketplaceUrl": "https://marketplace.atlassian.com/apps/1223472",
+      "risk": "CRITICAL_ABANDONED",
+      "riskLabel": "CRITICAL (Abandoned Connect)",
+      "replacement": null
+    },
+    {
+      "key": "com.izymes.workzone",
+      "name": "Workzone: PullRequest Workflow",
+      "vendor": "Izymes Pty Ltd",
+      "installs": 235,
+      "users": 154086,
+      "rating": 4.84,
+      "hosts": [
+        "bitbucket"
+      ],
+      "lastReleaseDate": "2025-12-11",
+      "priceAnnual100Usd": null,
+      "priceAnnual500Usd": null,
+      "marketplaceUrl": "https://marketplace.atlassian.com/apps/1211303",
+      "risk": "MEDIUM_LEGACY",
+      "riskLabel": "MEDIUM (Legacy Connect)",
+      "replacement": null
+    },
+    {
+      "key": "asana-jira",
+      "name": "Asana Issue Links for Jira",
+      "vendor": "Bilith (Asana apps)",
+      "installs": 235,
+      "users": 24000,
+      "rating": 4.38,
+      "hosts": [
+        "jira"
+      ],
+      "lastReleaseDate": "2026-10-27",
+      "priceAnnual100Usd": 200.0,
+      "priceAnnual500Usd": 475.0,
+      "marketplaceUrl": "https://marketplace.atlassian.com/apps/1216786",
+      "risk": "MEDIUM_LEGACY",
+      "riskLabel": "MEDIUM (Legacy Connect)",
+      "replacement": null
+    },
+    {
+      "key": "com.soyatec.jira.plugins.jira-ganttchart-project",
+      "name": "GanttChart Project - Enterprise",
+      "vendor": "Soyatec",
+      "installs": 230,
+      "users": 48340,
+      "rating": 2.48,
+      "hosts": [
+        "jira"
+      ],
+      "lastReleaseDate": "2023-10-23",
+      "priceAnnual100Usd": 6600.0,
+      "priceAnnual500Usd": 19800.0,
+      "marketplaceUrl": "https://marketplace.atlassian.com/apps/41404",
+      "risk": "CRITICAL_ABANDONED",
+      "riskLabel": "CRITICAL (Abandoned Connect)",
+      "replacement": null
+    },
+    {
+      "key": "com.soldevelo.apps.time_assistant",
+      "name": "Time Assistant - Time Tracking and Workload Dashboard",
+      "vendor": "SolDevelo",
+      "installs": 224,
+      "users": 9399,
+      "rating": 5.0,
+      "hosts": [
+        "jira"
+      ],
+      "lastReleaseDate": "2026-11-13",
+      "priceAnnual100Usd": 200.0,
+      "priceAnnual500Usd": 295.0,
+      "marketplaceUrl": "https://marketplace.atlassian.com/apps/1235478",
+      "risk": "MEDIUM_LEGACY",
+      "riskLabel": "MEDIUM (Legacy Connect)",
+      "replacement": null
+    },
+    {
+      "key": "net.presago.icons.confluence.cloud",
+      "name": "Icons for Confluence",
+      "vendor": "Presago",
+      "installs": 220,
+      "users": 6331,
+      "rating": 5.0,
+      "hosts": [
+        "confluence"
+      ],
+      "lastReleaseDate": "2025-10-13",
+      "priceAnnual100Usd": 700.0,
+      "priceAnnual500Usd": 2850.0,
+      "marketplaceUrl": "https://marketplace.atlassian.com/apps/1224522",
+      "risk": "MEDIUM_LEGACY",
+      "riskLabel": "MEDIUM (Legacy Connect)",
+      "replacement": null
+    },
+    {
+      "key": "print-issues",
+      "name": "Print Issues in Jira",
+      "vendor": "Wruff",
+      "installs": 214,
+      "users": 22877,
+      "rating": 1.73,
+      "hosts": [
+        "jira"
+      ],
+      "lastReleaseDate": "2021-08-16",
+      "priceAnnual100Usd": null,
+      "priceAnnual500Usd": null,
+      "marketplaceUrl": "https://marketplace.atlassian.com/apps/1219537",
+      "risk": "CRITICAL_ABANDONED",
+      "riskLabel": "CRITICAL (Abandoned Connect)",
+      "replacement": {
+        "status": "PRIORITY_BUILD_Q1",
+        "name": "ExportVault: Zero-Egress PDF, Word & Excel Exporter for Jira",
+        "url": "#priority-migration-pass",
+        "note": "Pure-Forge 100% browser-rendered PDF/DOCX/XLSX + EU Data Residency replacement for abandoned Print Issues."
+      }
+    },
+    {
+      "key": "electronic-signing-cc",
+      "name": "Document Control for Confluence Cloud",
+      "vendor": "Phase Locked Software",
+      "installs": 213,
+      "users": 25417,
+      "rating": 4.46,
+      "hosts": [
+        "confluence"
+      ],
+      "lastReleaseDate": "2025-10-17",
+      "priceAnnual100Usd": 1250.0,
+      "priceAnnual500Usd": 3775.0,
+      "marketplaceUrl": "https://marketplace.atlassian.com/apps/1217765",
+      "risk": "HIGH_EXPOSURE",
+      "riskLabel": "HIGH (Unmigrated Connect)",
+      "replacement": {
+        "status": "LIVE_NOW",
+        "name": "PolicyGate ISO 27001 (Runs on Atlassian Forge)",
+        "url": "https://marketplace.atlassian.com/apps/1239698/policygate-iso-27001-policy-approvals-attestations?hosting=cloud&tab=overview",
+        "note": "Live Zero-Egress Confluence approval & policy sign-off app (20% Partner Margin)."
+      }
+    },
+    {
+      "key": "csfj-1",
+      "name": "Calendar Sync for Jira",
+      "vendor": "GLiNTECH - a Valiantys company",
+      "installs": 205,
+      "users": 21932,
+      "rating": 2.29,
+      "hosts": [
+        "jira"
+      ],
+      "lastReleaseDate": "2026-01-19",
+      "priceAnnual100Usd": 800.0,
+      "priceAnnual500Usd": 1925.0,
+      "marketplaceUrl": "https://marketplace.atlassian.com/apps/1214714",
+      "risk": "MEDIUM_LEGACY",
+      "riskLabel": "MEDIUM (Legacy Connect)",
+      "replacement": null
+    },
+    {
+      "key": "simplepdfexport.jira.sourcesprout",
+      "name": "Simple PDF Export for Jira",
+      "vendor": "Sourcesprout",
+      "installs": 183,
+      "users": 6407,
+      "rating": 4.06,
+      "hosts": [
+        "jira"
+      ],
+      "lastReleaseDate": "2021-11-09",
+      "priceAnnual100Usd": 2490.0,
+      "priceAnnual500Usd": 6465.0,
+      "marketplaceUrl": "https://marketplace.atlassian.com/apps/1224178",
+      "risk": "CRITICAL_ABANDONED",
+      "riskLabel": "CRITICAL (Abandoned Connect)",
+      "replacement": {
+        "status": "PRIORITY_BUILD_Q1",
+        "name": "ExportVault: Zero-Egress PDF, Word & Excel Exporter for Jira",
+        "url": "#priority-migration-pass",
+        "note": "Pure-Forge 100% browser-rendered PDF/DOCX/XLSX + EU Data Residency + Xporter import (entering Marketplace review Dec 2026)."
+      }
+    },
+    {
+      "key": "com.miniorange.exporter.confluenceexporter",
+      "name": "PDF exporter, HTML and Word exporter for Confluence Cloud",
+      "vendor": "miniOrange",
+      "installs": 176,
+      "users": 10975,
+      "rating": 3.12,
+      "hosts": [
+        "confluence"
+      ],
+      "lastReleaseDate": "2024-01-05",
+      "priceAnnual100Usd": 700.0,
+      "priceAnnual500Usd": 1775.0,
+      "marketplaceUrl": "https://marketplace.atlassian.com/apps/1229213",
+      "risk": "CRITICAL_ABANDONED",
+      "riskLabel": "CRITICAL (Abandoned Connect)",
+      "replacement": null
+    },
+    {
+      "key": "coji.deviniti.com",
+      "name": "Integrator for Confluence & Jira",
+      "vendor": "InLabs",
+      "installs": 170,
+      "users": 8903,
+      "rating": 2.81,
+      "hosts": [
+        "jira"
+      ],
+      "lastReleaseDate": "2025-04-17",
+      "priceAnnual100Usd": 900.0,
+      "priceAnnual500Usd": 2340.0,
+      "marketplaceUrl": "https://marketplace.atlassian.com/apps/1224763",
+      "risk": "MEDIUM_LEGACY",
+      "riskLabel": "MEDIUM (Legacy Connect)",
+      "replacement": null
+    },
+    {
+      "key": "instant-websites",
+      "name": "Instant Websites for Confluence",
+      "vendor": "GLiNTECH - a Valiantys company",
+      "installs": 167,
+      "users": 8335,
+      "rating": 4.42,
+      "hosts": [
+        "confluence"
+      ],
+      "lastReleaseDate": "2025-03-20",
+      "priceAnnual100Usd": 2750.0,
+      "priceAnnual500Usd": 6000.0,
+      "marketplaceUrl": "https://marketplace.atlassian.com/apps/1214121",
+      "risk": "HIGH_EXPOSURE",
+      "riskLabel": "HIGH (Unmigrated Connect)",
+      "replacement": null
+    },
+    {
+      "key": "com.deview-studios.atlassian.jira.issue-ai-analytics",
+      "name": "Issue AI Analytics for Jira (Cloud & Private AI)",
+      "vendor": "Deview Studios",
+      "installs": 159,
+      "users": 59029,
+      "rating": 4.58,
+      "hosts": [
+        "jira"
+      ],
+      "lastReleaseDate": "2026-12-10",
+      "priceAnnual100Usd": 780.0,
+      "priceAnnual500Usd": 3145.0,
+      "marketplaceUrl": "https://marketplace.atlassian.com/apps/1230009",
+      "risk": "MEDIUM_LEGACY",
+      "riskLabel": "MEDIUM (Legacy Connect)",
+      "replacement": null
+    },
+    {
+      "key": "box-jira",
+      "name": "Box for Jira",
+      "vendor": "Bilith Labs",
+      "installs": 155,
+      "users": 118621,
+      "rating": 5.0,
+      "hosts": [
+        "jira"
+      ],
+      "lastReleaseDate": "2026-10-26",
+      "priceAnnual100Usd": 350.0,
+      "priceAnnual500Usd": 900.0,
+      "marketplaceUrl": "https://marketplace.atlassian.com/apps/1216785",
+      "risk": "MEDIUM_LEGACY",
+      "riskLabel": "MEDIUM (Legacy Connect)",
+      "replacement": null
+    },
+    {
+      "key": "com.almbase.jira.fields-and-reports-extensions",
+      "name": "Fields & Reports Extensions for Jira",
+      "vendor": "Almbase",
+      "installs": 155,
+      "users": 15657,
+      "rating": 4.77,
+      "hosts": [
+        "jira"
+      ],
+      "lastReleaseDate": "2026-08-21",
+      "priceAnnual100Usd": 400.0,
+      "priceAnnual500Usd": 925.0,
+      "marketplaceUrl": "https://marketplace.atlassian.com/apps/1227347",
+      "risk": "MEDIUM_LEGACY",
+      "riskLabel": "MEDIUM (Legacy Connect)",
+      "replacement": null
+    },
+    {
+      "key": "swaggerhub-integration-for-confluence",
+      "name": "SwaggerHub Integration for Confluence",
+      "vendor": "SmartBear",
+      "installs": 154,
+      "users": 22001,
+      "rating": 3.12,
+      "hosts": [
+        "confluence"
+      ],
+      "lastReleaseDate": "2022-10-27",
+      "priceAnnual100Usd": 100.0,
+      "priceAnnual500Usd": 400.0,
+      "marketplaceUrl": "https://marketplace.atlassian.com/apps/1228834",
+      "risk": "CRITICAL_ABANDONED",
+      "riskLabel": "CRITICAL (Abandoned Connect)",
+      "replacement": null
+    },
+    {
+      "key": "com.bit.agile.bit-storymap",
+      "name": "Agile User Story Map PRO for Jira",
+      "vendor": "TimezoneAPI, Corp.",
+      "installs": 153,
+      "users": 41209,
+      "rating": 2.85,
+      "hosts": [
+        "jira"
+      ],
+      "lastReleaseDate": "2025-10-22",
+      "priceAnnual100Usd": 3000.0,
+      "priceAnnual500Usd": 9250.0,
+      "marketplaceUrl": "https://marketplace.atlassian.com/apps/1211098",
+      "risk": "HIGH_EXPOSURE",
+      "riskLabel": "HIGH (Unmigrated Connect)",
+      "replacement": null
+    }
+  ]
+}

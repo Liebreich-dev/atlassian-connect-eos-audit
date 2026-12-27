@@ -1,0 +1,29 @@
+{
+  "name": "atlassian-connect-eos-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency local CLI to audit Jira & Confluence Cloud installed apps against unmigrated Atlassian Connect apps before Jan 31, 2027 End of Support.",
+  "type": "module",
+  "bin": {
+    "atlassian-connect-eos-audit": "./bin/cli.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "atlassian",
+    "jira",
+    "confluence",
+    "atlassian-connect",
+    "forge",
+    "runs-on-atlassian",
+    "iso27001",
+    "ciso",
+    "security-audit"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Liebreich-dev/atlassian-connect-eos-audit.git"
+  },
+  "homepage": "https://liebreichsoftware.com/atlassian-connect-eos-audit/"
+}
